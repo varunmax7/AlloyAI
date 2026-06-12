@@ -1,0 +1,10 @@
+MODEL TRAINING RESULTS - 2026-06-12 20:33:37
+========================================
+
+Sample Prediction:
+- Input: {'stress': 650.0, 'temperature': 580.0, 'Al': 0.89, 'Ti': 1.78}
+- Predicted Life: 899.0 hours
+
+Model Performance:
+- MAE: 69.86 hours
+- R²: 0.89
